@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 260" role="img" aria-labelledby="title desc">
+  <title id="title">Education</title>
+  <desc id="desc">Systems Analysis and Development at Faculdade de Tecnologia Opet, 2015-2017. Postgraduate degree in Web Development with Modern Frameworks at UTFPR, 2021-2023. MBA in Software Engineering at the University of São Paulo, 2024-2026.</desc>
+  <style>
+    text { text-anchor: middle; font: 21px Arial, sans-serif; fill: #c6d3e1 }
+    .school { font-weight: bold; font-size: 28px; fill: #f5f8fc }
+    .years { font-size: 19px; fill: #ffce79 }
+    @media (max-width: 580px) {
+      text { font-size: 31px }
+      .school { font-size: 36px }
+      .years { font-size: 31px }
+    }
+  </style>
+  <defs>
+    <linearGradient id="steel" x2=".9" y2="1">
+      <stop stop-color="#58728c"/><stop offset="1" stop-color="#253849"/>
+    </linearGradient>
+    <linearGradient id="gold" x2=".8" y2="1">
+      <stop stop-color="#ffe7a6"/><stop offset="1" stop-color="#efa12c"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#84a0be" opacity=".16"/>
+    </pattern>
+    <g id="join">
+      <path d="M0 0H178" stroke="#7790aa" stroke-width="2"/>
+      <circle r="4" fill="#ffc763"/><circle cx="178" r="4" fill="#ffc763"/>
+    </g>
+    <g id="book" stroke="#abc0d6" stroke-linejoin="round" stroke-width="1.7">
+      <path d="M-44 0v12L5 35l39-19V4" fill="url(#steel)"/>
+      <path d="M5 23v12l39-19V4Z" fill="#cadae9"/>
+      <path d="M-44 0-5-19 44 4 5 23Z" fill="url(#steel)"/>
+      <path d="M-34 10l11 5" stroke="#ffcd70" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="920" height="260" rx="14" fill="#121b26"/>
+  <rect x="5" width="910" height="118" fill="url(#dots)"/>
+  <use href="#join" x="216" y="62"/><use href="#join" x="526" y="62"/>
+  <g transform="translate(150 58)">
+    <use href="#book" y="8"/><use href="#book" x="-5" y="-9"/><use href="#book" y="-26"/>
+    <path d="M-18-28l13-6 25 12-13 6Z" fill="url(#gold)"/>
+  </g>
+  <g transform="translate(460 62)" stroke="#b4cce4" stroke-width="2">
+    <rect x="-45" y="-36" width="90" height="72" rx="8" fill="url(#steel)"/>
+    <path d="M-35-27h18" stroke-width="3" stroke-dasharray="3 4"/>
+    <path d="M-45-18h90"/>
+    <path d="M-16-1-27 9l11 10M16-1 27 9 16 19M5-5-5 23" fill="none" stroke="#ffcd70" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(770 56)" stroke-width="2" stroke-linejoin="round">
+    <path d="M-33 3v25Q0 51 33 28V3" fill="url(#steel)" stroke="#b4cce4"/>
+    <path d="M-55 0 0-27 55 0 0 27Z" fill="url(#gold)" stroke="#ffe3a5"/>
+    <path d="M0 0 42 6V30" fill="none" stroke="#a6641c" stroke-width="3"/>
+    <circle r="4" fill="#795129"/>
+    <path d="M42 24l-4 15h8Z" fill="#ffcd70" stroke="#ffcd70"/>
+  </g>
+  <g transform="translate(150 0)">
+    <text class="years" y="140">2015 - 2017</text>
+    <text class="school" y="175">Opet</text>
+    <text y="207">Systems Analysis</text><text y="236">and Development</text>
+  </g>
+  <g transform="translate(460 0)">
+    <text class="years" y="140">2021 - 2023</text>
+    <text class="school" y="175">UTFPR</text>
+    <text y="207">Web Development</text><text y="236">Specialization</text>
+  </g>
+  <g transform="translate(770 0)">
+    <text class="years" y="140">2024 - 2026</text>
+    <text class="school" y="175">USP</text>
+    <text y="207">MBA in Software</text><text y="236">Engineering</text>
+  </g>
+</svg>

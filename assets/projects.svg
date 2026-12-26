@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 176" role="img" aria-labelledby="title desc">
+  <title id="title">21 logistics projects since 2017</title>
+  <desc id="desc">Each column is one project. Five covered WCS alone, five WMS and WCS, eight WMS alone, two WMS and YMS, and one YMS alone.</desc>
+  <style>
+    text { font: bold 24px Arial, sans-serif; fill: #f5f8fc }
+    .label { font-weight: normal; font-size: 19px; fill: #bfccdb }
+    .count { font-size: 30px; text-anchor: end }
+    @media (max-width: 580px) {
+      .label { display: none }
+      text, .count { font-size: 40px; transform: translateY(6px) }
+      .matrix { transform: translate(164px, 16px) scale(1.33, 1) }
+    }
+  </style>
+  <defs>
+    <pattern id="cell" width="23" height="48" patternUnits="userSpaceOnUse">
+      <rect x="2" y="9" width="19" height="30" rx="4" fill="white"/>
+    </pattern>
+    <mask id="columns">
+      <rect width="483" height="144" fill="url(#cell)"/>
+    </mask>
+  </defs>
+  <rect width="920" height="176" rx="14" fill="#121b26"/>
+  <text x="28" y="48">WMS</text><text class="label" x="112" y="47">Warehouse management</text>
+  <text x="28" y="96">WCS</text><text class="label" x="112" y="95">Warehouse control</text>
+  <text x="28" y="144">YMS</text><text class="label" x="112" y="143">Yard management</text>
+  <g class="matrix" transform="translate(352 16)" mask="url(#columns)">
+    <rect width="483" height="144" fill="#2b3c50"/>
+    <rect x="115" width="345" height="48" fill="#ffca65"/>
+    <rect y="48" width="230" height="48" fill="#9bc6f6"/>
+    <rect x="414" y="96" width="69" height="48" fill="#79d6c5"/>
+  </g>
+  <text class="count" x="892" y="50">15</text>
+  <text class="count" x="892" y="98">10</text>
+  <text class="count" x="892" y="146">3</text>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 384" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack by responsibility</title>
+  <desc id="desc">Backend with TypeScript, Node.js, Bun and Rust. Data with PostgreSQL, Oracle, PL/SQL and SQL Server. Integration with RabbitMQ, Redis, OPC UA and TCP/IP. Observability with OpenTelemetry, Prometheus, Grafana and Loki.</desc>
+  <style>
+    text { font: 22px Arial, sans-serif; text-anchor: middle; fill: #c6d3e1 }
+    .name { font-size: 26px; font-weight: bold; fill: #f5f8fc }
+    .tools { transform: translateY(174px) }
+    .icon { transform: translateY(89px) }
+    @media (max-width: 580px) {
+      text { text-anchor: start; font-size: 31px }
+      .name { font-size: 35px }
+      .tools { transform: translate(148px, 39px) }
+      .icon { transform: translate(79px, 98px) scale(1.1) }
+      #backend { transform: translate(0, 0) }
+      #data { transform: translate(460px, 0) }
+      #integration { transform: translate(0, 190px) }
+      #observability { transform: translate(460px, 190px) }
+      .grid { display: none }
+    }
+  </style>
+  <defs>
+    <linearGradient id="steel">
+      <stop stop-color="#5a738d"/><stop offset=".5" stop-color="#364e67"/><stop offset="1" stop-color="#1c2a3e"/>
+    </linearGradient>
+    <linearGradient id="amber" x2="1" y2="1">
+      <stop stop-color="#ffe5a2"/><stop offset="1" stop-color="#f6a631"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#84a0be" opacity=".16"/>
+    </pattern>
+    <g id="server" stroke="#a5bed7" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M-44 0v17L0 40l44-23V0Z" fill="url(#steel)"/>
+      <path d="M-44 0 0-23 44 0 0 23Z" fill="#435a72"/>
+      <path d="M0 23V40"/>
+      <path d="M-35 13l17 9" stroke="#ffcd70" stroke-width="4" stroke-dasharray="8 3 3 3"/>
+      <path d="M12 25l22-11" stroke-width="7" stroke-dasharray="1.6 3"/>
+    </g>
+    <g id="disk" stroke="#a5bed7" stroke-width="1.6">
+      <path fill="url(#steel)" d="M-37 0v17a37 14 0 0 0 74 0V0"/>
+      <ellipse rx="37" ry="14" fill="#40556b"/>
+      <path d="M-28 15l7 2.5" stroke="#ffcf62" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <g id="node" stroke="#aac2dc" stroke-width="1.6" stroke-linejoin="round">
+      <path d="M-17 0v17L0 26l17-9V0Z" fill="url(#steel)"/>
+      <path d="M-17 0 0-9 17 0 0 9Z" fill="#ffce73"/>
+      <path d="M0 9V26"/>
+    </g>
+  </defs>
+  <rect width="920" height="384" rx="14" fill="#121b26"/>
+  <g class="grid">
+    <rect x="5" width="910" height="125" fill="url(#dots)"/>
+    <path d="M230 40V346M460 40V346M690 40V346" stroke="#304357"/>
+  </g>
+  <g id="backend" transform="translate(115 0)">
+    <g class="icon">
+      <use href="#server" y="6"/><use href="#server" y="-16"/>
+      <path d="M-24-16 0-29 24-16 0-3Z" fill="url(#amber)"/>
+    </g>
+    <g class="tools">
+      <text class="name">Backend</text>
+      <text y="37">TypeScript</text><text y="69">Node.js</text>
+      <text y="101">Bun</text><text y="133">Rust</text>
+    </g>
+  </g>
+  <g id="data" transform="translate(345 0)">
+    <g class="icon">
+      <use href="#disk" y="10"/><use href="#disk" y="-10"/><use href="#disk" y="-30"/>
+      <ellipse cy="-30" rx="28" ry="9.5" fill="url(#amber)" stroke="#ffe098"/>
+    </g>
+    <g class="tools">
+      <text class="name">Data</text>
+      <text y="37">PostgreSQL</text><text y="69">Oracle</text>
+      <text y="101">PL/SQL</text><text y="133">SQL Server</text>
+    </g>
+  </g>
+  <g id="integration" transform="translate(575 0)">
+    <g class="icon">
+      <path d="M0-27 36 3 0 23-36 3Z" fill="none" stroke="#9ab9d2" stroke-width="3"/>
+      <use href="#node" y="-37"/><use href="#node" x="-36" y="-5"/>
+      <use href="#node" x="36" y="-5"/><use href="#node" y="16"/>
+    </g>
+    <g class="tools">
+      <text class="name">Integration</text>
+      <text y="37">RabbitMQ</text><text y="69">Redis</text>
+      <text y="101">OPC UA</text><text y="133">TCP/IP</text>
+    </g>
+  </g>
+  <g id="observability" transform="translate(805 0)">
+    <g class="icon" stroke-linejoin="round" stroke="#abc4dc" stroke-width="2">
+      <path d="M-8 18V34H-25V40H25V34H8V18Z" fill="url(#steel)"/>
+      <rect x="-46" y="-37" width="92" height="65" rx="7" fill="url(#steel)"/>
+      <rect x="-39" y="-30" width="78" height="50" rx="3" fill="#1e2d40" stroke="#718aa6"/>
+      <path d="M-33-3H-21L-12-18 0 10 12-11 18-3H32" fill="none" stroke="#ffca65" stroke-width="4"/>
+    </g>
+    <g class="tools">
+      <text class="name">Observability</text>
+      <text y="37">OpenTelemetry</text><text y="69">Prometheus</text>
+      <text y="101">Grafana</text><text y="133">Loki</text>
+    </g>
+  </g>
+</svg>
